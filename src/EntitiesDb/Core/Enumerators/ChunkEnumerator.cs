@@ -8,10 +8,10 @@ public unsafe ref struct ChunkEnumerator
 {
 	private ReadOnlyEnumerator<Chunk> _chunks;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 
 	[SkipLocalsInit]
-	public ChunkEnumerator(Span<Chunk> chunks, ChangeFilter? changeFilter, int? compareVersion)
+	public ChunkEnumerator(Span<Chunk> chunks, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_chunks = new ReadOnlyEnumerator<Chunk>(chunks);
 		_changeFilter = changeFilter;

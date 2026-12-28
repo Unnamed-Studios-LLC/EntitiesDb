@@ -10,11 +10,11 @@ public unsafe ref struct ArchetypeChunkEnumerator
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
 	private readonly int _changeFilterId;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;

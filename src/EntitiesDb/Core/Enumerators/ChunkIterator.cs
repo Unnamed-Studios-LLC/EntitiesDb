@@ -4,11 +4,11 @@ using System.Runtime.CompilerServices;
 namespace EntitiesDb;
 
 [SkipLocalsInit]
-public readonly ref struct ChunkIterator(Span<Chunk> chunks, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ChunkIterator(Span<Chunk> chunks, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Chunk> _chunks = chunks;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]

@@ -6,14 +6,14 @@ public sealed partial class QueryBuilder
 {
 	private readonly ArchetypeCollection _archetypes;
 	private readonly IParallelJobRunner? _parallelRunner;
-	private readonly int[] _globalChangeVersions;
+	private readonly long[] _globalChangeVersions;
 	private int _changeFilterId = -1;
 	private Signature _all;
 	private Signature _any;
 	private Signature _none;
 	private QueryFilterMode _filterMode;
 
-	internal QueryBuilder(ArchetypeCollection archetypes, IParallelJobRunner? parallelRunner, int[] globalChangeVersions)
+	internal QueryBuilder(ArchetypeCollection archetypes, IParallelJobRunner? parallelRunner, long[] globalChangeVersions)
 	{
 		_archetypes = archetypes;
 		_parallelRunner = parallelRunner;

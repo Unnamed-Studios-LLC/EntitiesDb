@@ -15,12 +15,12 @@ namespace EntitiesDb;
 public readonly ref struct UntrackedWriteHandle<T>
 {
 	internal readonly Ref<T> _first;
-	private readonly int[]? _localVersions; // null when the component isn't [TrackChanges]
-	private readonly int[] _globalVersions;
+	private readonly long[]? _localVersions; // null when the component isn't [TrackChanges]
+	private readonly long[] _globalVersions;
 	private readonly int _id;
 
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
-	internal UntrackedWriteHandle(ref T first, int[]? localVersions, int[] globalVersions, int id)
+	internal UntrackedWriteHandle(ref T first, long[]? localVersions, long[] globalVersions, int id)
 	{
 		_first = new Ref<T>(ref first);
 		_localVersions = localVersions;
@@ -48,12 +48,12 @@ public readonly ref struct UntrackedWriteHandle<T>
 public readonly ref struct UntrackedWriteHandle<T>
 {
 	internal readonly ref T _first;
-	private readonly int[]? _localVersions; // null when the component isn't [TrackChanges]
-	private readonly int[] _globalVersions;
+	private readonly long[]? _localVersions; // null when the component isn't [TrackChanges]
+	private readonly long[] _globalVersions;
 	private readonly int _id;
 
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
-	internal UntrackedWriteHandle(ref T first, int[]? localVersions, int[] globalVersions, int id)
+	internal UntrackedWriteHandle(ref T first, long[]? localVersions, long[] globalVersions, int id)
 	{
 		_first = ref first;
 		_localVersions = localVersions;

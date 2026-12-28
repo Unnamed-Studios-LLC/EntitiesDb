@@ -2,11 +2,11 @@
 
 namespace EntitiesDb;
 
-internal readonly ref struct ChangeFilterIterator(ReadOnlySpan<Chunk> chunks, ChangeFilter changeFilter, int compareVersion)
+internal readonly ref struct ChangeFilterIterator(ReadOnlySpan<Chunk> chunks, ChangeFilter changeFilter, long compareVersion)
 {
 	private readonly ReadOnlySpan<Chunk> _chunks = chunks;
 	private readonly ChangeFilter _changeFilter = changeFilter;
-	private readonly int _compareVersion = compareVersion;
+	private readonly long _compareVersion = compareVersion;
 
 	public ChangeFilterEnumerator GetEnumerator()
 	{

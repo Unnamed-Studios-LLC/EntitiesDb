@@ -5,11 +5,11 @@ using System.Runtime.CompilerServices;
 namespace EntitiesDb;
 
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -19,11 +19,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0>(Span<Archetype> archet
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -33,11 +33,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1>(Span<Archetype> ar
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -47,11 +47,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2>(Span<Archetype
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -61,11 +61,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3>(Span<Arche
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -75,11 +75,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4>(Span<A
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -89,11 +89,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5>(Sp
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -103,11 +103,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -117,11 +117,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -131,11 +131,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -145,11 +145,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -159,11 +159,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -173,11 +173,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -187,11 +187,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -201,11 +201,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -215,11 +215,11 @@ public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6
 	}
 }
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]

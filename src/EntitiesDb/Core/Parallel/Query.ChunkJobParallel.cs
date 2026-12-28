@@ -87,7 +87,7 @@ public partial class Query
 		ChunkJobParallel<T, DefaultAggregate<T>>(ref aggregate, options);
 	}
 
-	private static void AppendRanges(ChunkJobWork work, Archetype archetype, ChangeFilter? changeFilter, int? compareVersion)
+	private static void AppendRanges(ChunkJobWork work, Archetype archetype, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		if (changeFilter != null)
 		{

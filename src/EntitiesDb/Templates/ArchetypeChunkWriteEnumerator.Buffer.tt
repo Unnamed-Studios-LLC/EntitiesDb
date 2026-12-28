@@ -18,11 +18,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<<#= generics #>>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;

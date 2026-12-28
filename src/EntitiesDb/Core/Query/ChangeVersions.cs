@@ -29,7 +29,7 @@ internal static class ChangeVersions
 	/// <summary>
 	/// A zeroed version array for a new database
 	/// </summary>
-	public static int[] Create() => new int[2 * ComponentRegistry.MaxComponents];
+	public static long[] Create() => new long[2 * ComponentRegistry.MaxComponents];
 
 	/// <summary>
 	/// Marks a chunk changed for component <paramref name="id"/>
@@ -38,7 +38,7 @@ internal static class ChangeVersions
 	/// <param name="versions">The database's version array (see <see cref="ChangeVersions"/>)</param>
 	/// <param name="id">The component id</param>
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
-	public static void Mark(int[] localVersions, int[] versions, int id)
+	public static void Mark(long[] localVersions, long[] versions, int id)
 	{
 		// newer than anything a filter has consumed: every filter already sees this chunk as changed
 		if (unchecked(localVersions[id] - Volatile.Read(ref versions[ObservedOffset + id])) > 0)
@@ -50,7 +50,7 @@ internal static class ChangeVersions
 	/// Records that a change filter for component <paramref name="id"/> consumed <paramref name="version"/>
 	/// </summary>
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
-	public static void Observe(int[] versions, int id, int version) =>
+	public static void Observe(long[] versions, int id, long version) =>
 		InterlockedMax(ref versions[ObservedOffset + id], version);
 
 	/// <summary>
@@ -58,11 +58,11 @@ internal static class ChangeVersions
 	/// (wrap-safe), without a write when nothing changes
 	/// </summary>
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
-	public static void InterlockedMax(ref int location, int value)
+	public static void InterlockedMax(ref long location, long value)
 	{
 		unchecked
 		{
-			int current = Volatile.Read(ref location);
+			long current = Volatile.Read(ref location);
 			while (value - current > 0)
 			{
 				var seen = Interlocked.CompareExchange(ref location, value, current);

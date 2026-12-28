@@ -77,8 +77,8 @@ public unsafe class ChunkTests : IDisposable
 		var (types, unmanagedCount) = BuildComponentTypes();
 		int capacity = ArchetypeUtils.CalculateChunkCapacity(types, 4096);
 		var offsets = ArchetypeUtils.BuildIdOffsetLookup(types, unmanagedCount, capacity);
-		var globalChangeVersions = new int[256];
-		var localChangeVersions = new int[256];
+		var globalChangeVersions = new long[256];
+		var localChangeVersions = new long[256];
 
 		int unmanagedBytes = ComputeUnmanagedBytesTotal(types, capacity);
 		_srcBlock = Marshal.AllocHGlobal(unmanagedBytes);
@@ -100,9 +100,9 @@ public unsafe class ChunkTests : IDisposable
 		int chunkSize = 4096;
 		int capacity = ArchetypeUtils.CalculateChunkCapacity(types, chunkSize);
 		var offsets = ArchetypeUtils.BuildIdOffsetLookup(types, unmanagedCount, capacity);
-		var globalChangeVersions = new int[256];
-		var srcChangeVersions = new int[256];
-		var dstChangeVersions = new int[256];
+		var globalChangeVersions = new long[256];
+		var srcChangeVersions = new long[256];
+		var dstChangeVersions = new long[256];
 
 		// Unmanaged blocks
 		int unmanagedBytes = ComputeUnmanagedBytesTotal(types, capacity);

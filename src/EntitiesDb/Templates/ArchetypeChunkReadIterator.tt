@@ -13,11 +13,11 @@ namespace EntitiesDb;
 		var generics = FormatComma(index, "T{0}");
 #>
 [SkipLocalsInit]
-public readonly ref struct ArchetypeChunkReadIterator<<#= generics #>>(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+public readonly ref struct ArchetypeChunkReadIterator<<#= generics #>>(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 {
 	private readonly Span<Archetype> _archetypes = archetypes;
 	private readonly ChangeFilter? _changeFilter = changeFilter;
-	private readonly int? _compareVersion = compareVersion;
+	private readonly long? _compareVersion = compareVersion;
 
 	[SkipLocalsInit]
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]

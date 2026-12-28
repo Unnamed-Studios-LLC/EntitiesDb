@@ -36,7 +36,7 @@ public unsafe sealed partial class Archetype
 	/// <summary>
 	/// A global array of change versions
 	/// </summary>
-	private readonly int[] _globalChangeVersions;
+	private readonly long[] _globalChangeVersions;
 
     /// <summary>
     /// <see cref="ComponentType.Id"/> to offset lookup table
@@ -87,7 +87,7 @@ public unsafe sealed partial class Archetype
 	/// </summary>
 	private bool _disposed;
 
-	internal Archetype(in Signature signature, ComponentType[] componentTypes, ArrayFactory[] arrayFactories, int unmanagedComponentCount, int chunkByteSize, int[] globalChangeVersions)
+	internal Archetype(in Signature signature, ComponentType[] componentTypes, ArrayFactory[] arrayFactories, int unmanagedComponentCount, int chunkByteSize, long[] globalChangeVersions)
 	{
 		Signature = signature;
 		ComponentTypes = componentTypes;
@@ -217,7 +217,7 @@ public unsafe sealed partial class Archetype
     /// <summary>
     /// Returns a chunk enumerator
     /// </summary>
-    public ChunkIterator GetChunks(ChangeFilter? changeFilter = null, int? compareVersion = null) => new(_chunks.AsSpan(0, ChunksInUse), changeFilter, compareVersion);
+    public ChunkIterator GetChunks(ChangeFilter? changeFilter = null, long? compareVersion = null) => new(_chunks.AsSpan(0, ChunksInUse), changeFilter, compareVersion);
 
 	/// <summary>
 	/// Returns a chunk enumerator

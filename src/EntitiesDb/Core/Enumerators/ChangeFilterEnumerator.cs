@@ -9,11 +9,11 @@ internal ref struct ChangeFilterEnumerator
 	private readonly ReadOnlySpan<Chunk> _chunks;
 	private readonly ChangeFilter _changeFilter;
 	private readonly int _changeFilterId;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index = -1;
 	private int _size = 0;
 
-	public ChangeFilterEnumerator(ReadOnlySpan<Chunk> chunks, ChangeFilter changeFilter, int compareVersion)
+	public ChangeFilterEnumerator(ReadOnlySpan<Chunk> chunks, ChangeFilter changeFilter, long compareVersion)
 	{
 		_chunks = chunks;
 		_changeFilter = changeFilter;

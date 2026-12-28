@@ -37,7 +37,7 @@ public sealed class ArchetypeTests
 		// Unmanaged first, then managed
 		var componentTypes = new[] { ctInt, ctFloat, ctName };
 		int unmanagedCount = componentTypes.Count(t => t.IsUnmanaged);
-		var globalChangeVersions = new int[256];
+		var globalChangeVersions = new long[256];
 
 		// Signature includes all three
 		var signature = Sig(ctInt.Id, ctFloat.Id, ctName.Id);
@@ -212,7 +212,7 @@ public sealed class ArchetypeTests
 		int dstUnmanagedCount = dstTypes.Count(t => t.IsUnmanaged);
 		var dstSig = Sig(dInt.Id, dName.Id);
 		var dstFactories = FactoriesForManaged(dstTypes);
-		var globalChangeVersions = new int[256];
+		var globalChangeVersions = new long[256];
 		var dstArch = new Archetype(dstSig, dstTypes, dstFactories, dstUnmanagedCount, 4096, globalChangeVersions);
 
 		try

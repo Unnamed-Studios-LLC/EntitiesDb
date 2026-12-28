@@ -38,7 +38,7 @@ public sealed class ChangeVersionTests
 		return count;
 	}
 
-	private static int Global(EntityDatabase db) => db.GlobalChangeVersions[Component<Tracked>.Id];
+	private static long Global(EntityDatabase db) => db.GlobalChangeVersions[Component<Tracked>.Id];
 
 	[Fact]
 	public void WriteAfterTheFilterConsumedTheChunk_IsSeen()
@@ -187,5 +187,41 @@ public sealed class ChangeVersionTests
 			Assert.Equal(chunks, Changed(query));
 			Assert.Equal(0, Changed(query));
 		}
+	}
+
+	internal record struct Idle(int Value);
+
+	/// <summary>
+	/// A long-running database: the version moves more than 2^31 past a chunk nobody has written since the start.
+	/// With 32-bit versions that chunk compared as newer, and the filter that visited it took the observed version
+	/// back to the chunk's: other chunks then counted as marked but not as changed, and were never seen again.
+	/// </summary>
+	[Fact]
+	public void VersionsFarPastAnIdleChunk_EveryWriteIsStillSeen()
+	{
+		using var db = new EntityDatabase(new(ChunkBytes, int.MaxValue, -1));
+		db.Create(new Tracked(0), new Idle(0)); // never written again
+		var busy = db.Create(new Tracked(0));
+		var other = db.Create(new Tracked(0), new Plain(0));
+		var query = TrackedQuery(db);
+
+		// as if the versions between had been handed out
+		var id = Component<Tracked>.Id;
+		db.GlobalChangeVersions[id] = int.MaxValue - 100;
+		query.ResetChanges();
+
+		for (int pass = 0; pass < 400; pass++)
+		{
+			db.Write<Tracked>(busy).Value++;
+			if (pass % 7 == 0) db.Write<Tracked>(other).Value++; // not in the pass the version goes past 2^31
+			foreach (ref readonly var chunk in query)
+			{
+				var tracked = chunk.WriteHandle<Tracked>();
+				for (int i = 0; i < chunk.EntityCount; i++) tracked[i] = default;
+			}
+			query.ResetChanges();
+			Assert.True(db.Read<Tracked>(busy).Value == 0 && db.Read<Tracked>(other).Value == 0, $"a write was missed in pass {pass}");
+		}
+		Assert.Equal(0, Changed(query));
 	}
 }

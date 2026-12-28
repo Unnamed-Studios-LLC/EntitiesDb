@@ -5,9 +5,9 @@ namespace EntitiesDb;
 
 public class ChangeFilter
 {
-	internal int InternalVersion;
+	internal long InternalVersion;
 
-	internal ChangeFilter(int id, int version, int[] globalChangeVersions)
+	internal ChangeFilter(int id, long version, long[] globalChangeVersions)
 	{
 		Id = id;
 		InternalVersion = version;
@@ -16,8 +16,8 @@ public class ChangeFilter
 	}
 
 	public int Id { get; }
-	public int Version => InternalVersion;
-	public int[] GlobalChangeVersions { get; }
+	public long Version => InternalVersion;
+	public long[] GlobalChangeVersions { get; }
 
 	public void Reset()
 	{
@@ -30,7 +30,7 @@ public class ChangeFilter
 	/// Consumes a changed chunk's version: this filter's version becomes at least <paramref name="chunkVersion"/>
 	/// </summary>
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
-	internal void Observe(int chunkVersion)
+	internal void Observe(long chunkVersion)
 	{
 		ChangeVersions.InterlockedMax(ref InternalVersion, chunkVersion);
 		ChangeVersions.Observe(GlobalChangeVersions, Id, chunkVersion);

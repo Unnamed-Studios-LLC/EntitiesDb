@@ -139,10 +139,10 @@ internal unsafe static class ArchetypeUtils
 	/// <param name="componentTypes"></param>
 	/// <param name="globalChangeVersions"></param>
 	/// <returns></returns>
-	public static int[] BuildChangeVersions(int[] globalChangeVersions)
+	public static long[] BuildChangeVersions(long[] globalChangeVersions)
 	{
 		// the global row only: the observed row (see ChangeVersions) belongs to the database
-		var changeFilters = ArrayPool<int>.Shared.Rent(ComponentRegistry.MaxComponents);
+		var changeFilters = ArrayPool<long>.Shared.Rent(ComponentRegistry.MaxComponents);
 		Array.Copy(globalChangeVersions, changeFilters, ComponentRegistry.MaxComponents);
 		return changeFilters;
 	}

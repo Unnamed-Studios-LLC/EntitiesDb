@@ -8,9 +8,9 @@ public readonly ref struct ArchetypeChunkIterator
 {
 	private readonly Span<Archetype> _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int? _compareVersion;
+	private readonly long? _compareVersion;
 
-	public ArchetypeChunkIterator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkIterator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = archetypes;
 		_changeFilter = changeFilter;

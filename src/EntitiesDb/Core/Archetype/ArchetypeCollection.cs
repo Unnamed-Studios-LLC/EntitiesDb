@@ -22,10 +22,10 @@ public sealed partial class ArchetypeCollection
 	private ArchetypeSlot[] _slots = new ArchetypeSlot[64];
 	private int _nextIndex = 1;
 	private readonly Stack<int> _freeIndices = new();
-	private readonly int[] _globalChangeVersions;
+	private readonly long[] _globalChangeVersions;
 	private Archetype? _lastArchetype;
 
-	internal ArchetypeCollection(int chunkByteSize, int[] globalChangeVersions)
+	internal ArchetypeCollection(int chunkByteSize, long[] globalChangeVersions)
 	{
 		_chunkByteSize = chunkByteSize;
 		_globalChangeVersions = globalChangeVersions;

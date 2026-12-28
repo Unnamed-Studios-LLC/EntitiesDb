@@ -9,11 +9,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -86,11 +86,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -164,11 +164,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2, T3>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -243,11 +243,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2, T3, T4>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -323,11 +323,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2, T3, T4, T5>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -404,11 +404,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2, T3, T4, T5, T6>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -486,11 +486,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -569,11 +569,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -653,11 +653,11 @@ public ref struct ArchetypeChunkReadMixed1Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed1Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -729,11 +729,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -806,11 +806,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2, T3>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -884,11 +884,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2, T3, T4>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -963,11 +963,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2, T3, T4, T5>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1043,11 +1043,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2, T3, T4, T5, T6>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1124,11 +1124,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1206,11 +1206,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1289,11 +1289,11 @@ public ref struct ArchetypeChunkReadMixed2Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed2Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1365,11 +1365,11 @@ public ref struct ArchetypeChunkReadMixed3Enumerator<T0, T1, T2, T3>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1442,11 +1442,11 @@ public ref struct ArchetypeChunkReadMixed3Enumerator<T0, T1, T2, T3, T4>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1520,11 +1520,11 @@ public ref struct ArchetypeChunkReadMixed3Enumerator<T0, T1, T2, T3, T4, T5>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1599,11 +1599,11 @@ public ref struct ArchetypeChunkReadMixed3Enumerator<T0, T1, T2, T3, T4, T5, T6>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1679,11 +1679,11 @@ public ref struct ArchetypeChunkReadMixed3Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1760,11 +1760,11 @@ public ref struct ArchetypeChunkReadMixed3Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1842,11 +1842,11 @@ public ref struct ArchetypeChunkReadMixed3Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed3Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1918,11 +1918,11 @@ public ref struct ArchetypeChunkReadMixed4Enumerator<T0, T1, T2, T3, T4>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1995,11 +1995,11 @@ public ref struct ArchetypeChunkReadMixed4Enumerator<T0, T1, T2, T3, T4, T5>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2073,11 +2073,11 @@ public ref struct ArchetypeChunkReadMixed4Enumerator<T0, T1, T2, T3, T4, T5, T6>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2152,11 +2152,11 @@ public ref struct ArchetypeChunkReadMixed4Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2232,11 +2232,11 @@ public ref struct ArchetypeChunkReadMixed4Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2313,11 +2313,11 @@ public ref struct ArchetypeChunkReadMixed4Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed4Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2389,11 +2389,11 @@ public ref struct ArchetypeChunkReadMixed5Enumerator<T0, T1, T2, T3, T4, T5>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2466,11 +2466,11 @@ public ref struct ArchetypeChunkReadMixed5Enumerator<T0, T1, T2, T3, T4, T5, T6>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2544,11 +2544,11 @@ public ref struct ArchetypeChunkReadMixed5Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2623,11 +2623,11 @@ public ref struct ArchetypeChunkReadMixed5Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2703,11 +2703,11 @@ public ref struct ArchetypeChunkReadMixed5Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed5Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2779,11 +2779,11 @@ public ref struct ArchetypeChunkReadMixed6Enumerator<T0, T1, T2, T3, T4, T5, T6>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2856,11 +2856,11 @@ public ref struct ArchetypeChunkReadMixed6Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -2934,11 +2934,11 @@ public ref struct ArchetypeChunkReadMixed6Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -3013,11 +3013,11 @@ public ref struct ArchetypeChunkReadMixed6Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed6Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -3089,11 +3089,11 @@ public ref struct ArchetypeChunkReadMixed7Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed7Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed7Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -3166,11 +3166,11 @@ public ref struct ArchetypeChunkReadMixed7Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed7Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed7Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -3244,11 +3244,11 @@ public ref struct ArchetypeChunkReadMixed7Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed7Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed7Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -3320,11 +3320,11 @@ public ref struct ArchetypeChunkReadMixed8Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed8Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed8Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -3397,11 +3397,11 @@ public ref struct ArchetypeChunkReadMixed8Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed8Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed8Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -3473,11 +3473,11 @@ public ref struct ArchetypeChunkReadMixed9Enumerator<T0, T1, T2, T3, T4, T5, T6,
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkReadMixed9Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkReadMixed9Enumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;

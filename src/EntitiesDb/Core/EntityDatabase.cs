@@ -11,7 +11,7 @@ namespace EntitiesDb;
 public sealed partial class EntityDatabase : IDisposable
 {
 	private readonly EntityMap _entityMap;
-	private readonly int[] _globalChangeVersions = ChangeVersions.Create();
+	private readonly long[] _globalChangeVersions = ChangeVersions.Create();
 	private readonly bool _disposeParallelRunner = false;
 
 	/// <summary>
@@ -70,7 +70,7 @@ public sealed partial class EntityDatabase : IDisposable
 	/// <summary>
 	/// Per component id, the latest change version handed to any chunk
 	/// </summary>
-	internal int[] GlobalChangeVersions => _globalChangeVersions;
+	internal long[] GlobalChangeVersions => _globalChangeVersions;
 
 	/// <summary>
 	/// Adds a component to an entity. Entity components are copied to a new <see cref="Archetype"/>.

@@ -9,11 +9,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -86,11 +86,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -164,11 +164,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -243,11 +243,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -323,11 +323,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -404,11 +404,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5>
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -486,11 +486,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -569,11 +569,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -653,11 +653,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -738,11 +738,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -824,11 +824,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -911,11 +911,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -999,11 +999,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1088,11 +1088,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1178,11 +1178,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;
@@ -1269,11 +1269,11 @@ public ref struct ArchetypeChunkWriteBufferEnumerator<T0, T1, T2, T3, T4, T5, T6
 {
 	private ArchetypeEnumerator _archetypes;
 	private readonly ChangeFilter? _changeFilter;
-	private readonly int _compareVersion;
+	private readonly long _compareVersion;
 	private int _index;
 
 	[SkipLocalsInit]
-	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, int? compareVersion)
+	public ArchetypeChunkWriteBufferEnumerator(Span<Archetype> archetypes, ChangeFilter? changeFilter, long? compareVersion)
 	{
 		_archetypes = new ArchetypeEnumerator(archetypes);
 		_changeFilter = changeFilter;

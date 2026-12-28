@@ -10,7 +10,7 @@ namespace EntitiesDb;
 [SkipLocalsInit]
 public partial struct Chunk
 {
-	internal Chunk(nint unmanagedComponents, Array[] managedComponents, int[] globalChangeVersions, int[] localChangeVersions, int[] idToOffsets)
+	internal Chunk(nint unmanagedComponents, Array[] managedComponents, long[] globalChangeVersions, long[] localChangeVersions, int[] idToOffsets)
 	{
 		UnmanagedComponents = unmanagedComponents;
 		ManagedComponents = managedComponents;
@@ -32,12 +32,12 @@ public partial struct Chunk
 	/// <summary>
 	/// An array of change versions
 	/// </summary>
-	internal readonly int[] LocalChangeVersions { get; }
+	internal readonly long[] LocalChangeVersions { get; }
 
 	/// <summary>
 	/// An array of global change versions
 	/// </summary>
-	internal readonly int[] GlobalChangeVersions { get; }
+	internal readonly long[] GlobalChangeVersions { get; }
 
 	/// <summary>
 	/// Id to offset mapping
